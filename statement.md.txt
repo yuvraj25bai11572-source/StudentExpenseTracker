@@ -1,0 +1,15 @@
+# Problem Statement
+Students often overspend because they don’t have a simple way to track their daily expenses.
+
+# Scope
+- Add expenses
+- View expenses
+- Calculate total spent
+
+# Target Users
+College Students
+
+# High Level Features
+- Very simple menu-driven interface
+- Data stored temporarily in memory
+- Summarizes total expenditure

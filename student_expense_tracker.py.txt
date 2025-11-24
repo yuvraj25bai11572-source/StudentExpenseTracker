@@ -1,0 +1,50 @@
+# student_expense_tracker.py
+# A very simple expense tracker made by a college student
+
+expenses = []
+
+def add_expense():
+    name = input("Enter item name: ")
+    try:
+        amount = float(input("Enter amount: "))
+        expenses.append((name, amount))
+        print("Expense added!\n")
+    except:
+        print("Invalid amount! Try again.\n")
+
+def view_expenses():
+    if len(expenses) == 0:
+        print("No expenses added yet.\n")
+    else:
+        print("Your Expenses:")
+        for item in expenses:
+            print(f"- {item[0]} : Rs {item[1]}")
+        print()
+
+def total_expenses():
+    total = sum([item[1] for item in expenses])
+    print(f"Total money spent: Rs {total}\n")
+
+def main():
+    while True:
+        print("===== Student Expense Tracker =====")
+        print("1. Add Expense")
+        print("2. View Expenses")
+        print("3. Total Expenses")
+        print("4. Exit")
+
+        choice = input("Enter choice: ")
+
+        if choice == "1":
+            add_expense()
+        elif choice == "2":
+            view_expenses()
+        elif choice == "3":
+            total_expenses()
+        elif choice == "4":
+            print("Goodbye!")
+            break
+        else:
+            print("Invalid choice!\n")
+
+main()
